@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crop Yield Predictor</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Crop Yield Prediction</h1>
+            <p>Enter the name of your crop to get predictions on soil type, locations, temperature, and season.</p>
+        </div>
+        <form id="crop-form">
+            <label for="crop">Enter Crop Name</label>
+            <input type="text" id="crop" name="crop" placeholder="e.g. Wheat, Rice" required>
+            <button type="submit">Predict</button>
+        </form>
+        <div id="result" class="result-card"></div>
+    </div>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
